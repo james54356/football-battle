@@ -1,12 +1,30 @@
-FOOTBALL BATTLE - PROYECTO MULTIPAGINA
+FOOTBALL BATTLE V10
+===================
 
-Para publicar en GitHub Pages:
-1. Descomprime este ZIP.
-2. Sube TODO el contenido de esta carpeta a la raíz del repositorio.
-3. Deben quedar index.html, las demás páginas, y las carpetas css y js en la raíz.
-4. En GitHub Pages selecciona la rama main y la carpeta /(root).
+Contenido:
+- Sitio multipágina: Inicio, Jugadores, Equipos, Player Battle, Team Battle, Mini torneo y Estadísticas.
+- Datos de 18 jugadores y 12 clubes.
+- Estadísticas orientativas: media, ataque, defensa y velocidad.
+- Simulaciones recreativas con variación aleatoria.
+- Historial local de resultados (se guarda en el navegador del dispositivo).
 
-Páginas: Inicio, Jugadores, Equipos, Player Battle, Team Battle y Mini torneo.
-Incluye JavaScript para filtros, comparación de jugadores, simulación de partidos y mini torneo.
-Los resultados son simulaciones recreativas, no datos oficiales en vivo.
-Enlaces externos: FIFA, UEFA, ESPN Fútbol y Transfermarkt.
+Cómo probar:
+1. Extrae toda la carpeta FOOTBALL_BATTLE_V10.
+2. Abre index.html en un navegador.
+3. Usa el menú para visitar las diferentes páginas.
+
+Cómo publicar:
+Sube TODOS los archivos y carpetas manteniendo la misma estructura al repositorio de GitHub Pages.
+No subas solamente index.html: también son necesarias las carpetas css y js.
+
+Nota:
+Las estadísticas son valores de referencia del proyecto y no representan datos oficiales en tiempo real.
+Las fotografías y escudos dependen de enlaces externos; si alguno no carga, la aplicación muestra una imagen alternativa o deja el espacio vacío.
+
+
+ENLACES EXTERNOS:
+- FIFA: https://www.fifa.com/
+- UEFA: https://www.uefa.com/
+- ESPN Fútbol: https://www.espn.com/soccer/
+- Transfermarkt: https://www.transfermarkt.com/
+Los enlaces se abren en una pestaña nueva desde el menú de todas las páginas y desde la sección Fútbol en la web del inicio.
